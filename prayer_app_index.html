@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prayer Guide - Hanafi</title>
+<style>
+body { font-family: Arial, sans-serif; background: #0b1220; color: white; margin: 0; padding: 0; }
+header { padding: 20px; text-align: center; background: #1e293b; }
+main { max-width: 900px; margin: auto; padding: 20px; }
+.pose { text-align: center; margin: 20px 0; }
+video, img { max-width: 100%; border-radius: 12px; }
+.controls { text-align: center; margin: 20px 0; }
+button { padding: 10px 15px; margin: 5px; border: none; border-radius: 8px; background: #22c55e; color: black; font-weight: bold; cursor: pointer; }
+.steps { background: rgba(255,255,255,0.05); padding: 15px; border-radius: 10px; }
+.step { padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.step:last-child { border-bottom: none; }
+.ar { direction: rtl; font-size: 20px; margin-top: 5px; }
+.tr { font-size: 14px; color: #cbd5e1; margin-top: 3px; }
+.en { font-size: 12px; color: #9ca3af; margin-top: 3px; }
+</style>
+</head>
+<body>
+<header>
+<h1>🕋 Prayer Guide (Hanafi)</h1>
+<p>Animated + Video Guidance for 5 Daily Prayers</p>
+</header>
+<main>
+<div class="controls">
+<button onclick="showAnimation()">Show Animation</button>
+<button onclick="showVideo()">Show Video</button>
+</div>
+<div class="pose" id="displayArea">
+<img src="https://via.placeholder.com/400x300.png?text=Prayer+Animation" alt="Prayer Animation">
+</div>
+<div class="steps">
+<div class="step">
+<strong>1. Takbir al-Ihram</strong>
+<div class="ar">الله أكبر</div>
+<div class="tr">Allāhu Akbar</div>
+<div class="en">Allah is the Greatest</div>
+</div>
+<div class="step">
+<strong>2. Qiyam (Standing)</strong>
+<div class="ar">سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ</div>
+<div class="tr">Subḥānaka Allāhumma wa biḥamdika...</div>
+<div class="en">Glory be to You, O Allah, and praise be to You...</div>
+</div>
+<div class="step">
+<strong>3. Ruku (Bowing)</strong>
+<div class="ar">سُبْحَانَ رَبِّيَ الْعَظِيم</div>
+<div class="tr">Subḥāna rabbiyal-ʿaẓīm</div>
+<div class="en">Glory be to my Lord, the Magnificent</div>
+</div>
+<!-- Add other steps similarly -->
+</div>
+</main>
+<script>
+function showAnimation(){
+document.getElementById('displayArea').innerHTML = '<img src="https://via.placeholder.com/400x300.png?text=Prayer+Animation" alt="Prayer Animation">';
+}
+function showVideo(){
+document.getElementById('displayArea').innerHTML = '<video controls><source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4">Your browser does not support the video tag.</video>';
+}
+</script>
+</body>
+</html>
